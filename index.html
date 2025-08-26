@@ -1,24 +1,242 @@
-<!-- 
-HTML Template for Missions, delete and replace with mission HTML
--->
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="style.css" />
-  <title>Gnius Club</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playbook Sesión 1: ¡Tu Taller de Historias Digitales!</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
-
 <body>
-  <h1>
-    Playbook HTML Placeholder Template
-  </h1>
-  <p>
-    Replace with actual playbook code.
-  </p>
-  <script src="script.js"></script>
-</body>
 
+    <header>
+        <h1><span class="book-icon">📋</span> <strong>Playbook Sesión 1: ¡Tu Taller de Historias Digitales!</strong></h1>
+        <div class="header-widgets">
+            <div class="timer-container">
+                <span id="timer">⏱️ 00:00</span>
+                <button id="startStop">Start</button>
+                <button id="reset">Reset</button>
+            </div>
+            <div class="theme-toggle">
+                <i class="fas fa-sun"></i>
+                <label class="switch">
+                    <input type="checkbox" id="theme-toggle-input">
+                    <span class="slider round"></span>
+                </label>
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <aside class="activity-list">
+            <h2>Actividades</h2>
+            <ul>
+                <li><a href="#activity-0">📝</a></li>
+                <li><a href="#activity-1">1</a></li>
+                <li><a href="#activity-2">2</a></li>
+                <li><a href="#activity-3">3</a></li>
+            </ul>
+
+            <div class="sidebar-info">
+                <p>💡 Cada actividad está cuidadosamente diseñada para involucrar a los estudiantes.</p>
+                <p>⏱️ Se proporcionan estimaciones de tiempo para cada actividad para ayudarle a mantener el rumbo.</p>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+
+            <button id="toggle-dialogues">Mostrar todos los diálogos</button>
+
+            <!-- SECCIÓN "DE UN VISTAZO" (ANTES ACTIVITY-0) -->
+            <div class="activity-card" id="activity-0">
+                <h2><span class="book-icon">📝</span> De un Vistazo: Sesión Gnius</h2>
+                <p class="overview-subtitle">Resumen rápido de objetivos, materiales y preparación para el facilitador.</p>
+                <div class="overview-table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 50%;">Objetivos, Tácticas y Entregable</th>
+                                <th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <strong>Objetivos:</strong>
+                                    <ul>
+                                        <li>Inspirar a los estudiantes sobre el poder de la creatividad y la tecnología.</li>
+                                        <li>Entender que Gnius Club es un lugar divertido para inventar y crear.</li>
+                                        <li>Familiarizarse completamente con la interfaz de ScratchJr, su "lienzo digital".</li>
+                                    </ul>
+                                    <strong>Secuencia de Clase:</strong>
+                                    <ul>
+                                        <li><strong class="tactic-highlight">⚡¡Bienvenidos, Creadores!:</strong> Encender la chispa de la curiosidad y presentar la misión.</li>
+                                        <li><strong class="tactic-highlight">⚡Explorando Nuestro Taller Digital:</strong> Tour guiado y primera interacción con la herramienta.</li>
+                                        <li><strong class="tactic-highlight">⚡Mi Primera Creación:</strong> Logro inicial de autoría y personalización.</li>
+                                    </ul>
+                                    <strong>Entregable Clave:</strong>
+                                    <ul>
+                                        <li>Un personaje (sprite) en ScratchJr personalizado con un nuevo color o un dibujo simple, demostrando la primera interacción exitosa con la herramienta de edición.</li>
+                                    </ul>
+                                </td>
+                                <td>
+                                    <strong>Materiales Específicos:</strong>
+                                    <ul>
+                                        <li>Proyector o pantalla interactiva.</li>
+                                        <li>Dispositivos (tabletas o computadoras) con la aplicación <strong>ScratchJr</strong> instalada y funcionando (1 por alumno o por pareja).</li>
+                                        <li>Conexión a internet estable (solo para el proyector del facilitador).</li>
+                                        <li><strong>Video Inspirador:</strong> Un video corto (1-2 min), visual y sin mucho diálogo sobre la creatividad, como "The Power of Creativity" o similar.</li>
+                                    </ul>
+                                    <strong>Preparación Previa para ESTA Sesión:</strong>
+                                    <ol>
+                                        <li><strong>Verificación Técnica:</strong> Asegúrate de que ScratchJr esté instalado y funcione correctamente en TODOS los dispositivos de los estudiantes.</li>
+                                        <li><strong>Prueba de Video:</strong> Ten el video inspirador listo y probado para proyectar sin problemas.</li>
+                                        <li><strong>Familiarízate:</strong> Abre ScratchJr y repasa la ubicación del editor de personajes y las herramientas básicas de pintura para poder guiar a los niños fluidamente.</li>
+                                    </ol>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <!-- FIN DE LA SECCIÓN "DE UN VISTAZO" -->
+
+            <div class="activity-card" id="activity-1">
+                <h2>⚡ Actividad 1: ¡Bienvenidos, Creadores! ⏰ 10 minutos</h2>
+                <p>Encender la chispa de la curiosidad y presentar Gnius Club como una aventura creativa.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: La Gran Bienvenida ⏰ 3 minutos</h3>
+                            <p>(El facilitador se para frente al grupo con una gran sonrisa y mucha energía. Usa un tono de voz entusiasta y un poco misterioso).</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">¡Hola, hola, súper estrellas y futuros inventores! ¡Bienvenidos a su primer día en Gnius Club! Quiero que se olviden de todo lo que conocen de otras clases. Esto no es una clase normal... ¡No, no, no! ¡Esto es un... <strong>Taller de Magia</strong>! Un laboratorio secreto donde sus ideas más locas y divertidas van a cobrar vida. ¿Alguna vez han imaginado una historia tan increíble que les gustaría que todos la vieran? ¿O un personaje tan genial que desearían que se moviera y saltara? ¡Pues aquí en Gnius Club, vamos a aprender los hechizos secretos para hacer que todo eso suceda! Ustedes no son solo estudiantes, ¡desde hoy son <strong>Creadores</strong>, <strong>Inventores</strong> y <strong>Magos de la Tecnología</strong>!</p>
+                            </div>
+                        </div>
+                    </div>
+                      <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: La Chispa de Inspiración ⏰ 4 minutos</h3>
+                            <p>(El facilitador cambia a un tono inspirador y proyecta el video seleccionado).</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">Todo gran inventor necesita una chispa de inspiración. Les voy a mostrar un video muy corto y muy especial. No necesitan entender ninguna palabra, solo necesitan abrir bien los ojos y el corazón, y dejar que las ideas vuelen en su imaginación. Pongan mucha atención...</p>
+                                <p class="dialogue assistant">(Reproducir el video inspirador. Al terminar, apagar el video y volver a dirigirse a los niños con emoción).</p>
+                                <p class="dialogue assistant">¡Wow! ¿Vieron eso? ¿Vieron cómo una simple línea puede convertirse en una increíble aventura? ¡Ese es el poder que tienen ustedes! Dentro de su cabeza hay mundos enteros esperando a salir. Y aquí en Gnius Club, les daremos las herramientas para que puedan mostrárselos a todos. Todo lo que vieron, ¡ustedes también pueden crearlo!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Presentando la Caja de Herramientas Mágicas ⏰ 3 minutos</h3>
+                            <p>(El facilitador crea expectación antes de nombrar la herramienta principal).</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">Y para empezar nuestra aventura, todo mago necesita su primera herramienta. Nuestra primera herramienta mágica es como un lienzo en blanco, una hoja de papel que nunca se acaba y una caja de colores que tiene todos los tonos del universo. Se llama... <strong>ScratchJr</strong>! ¡Díganlo conmigo! ¡Scratch-Ju-nior! ¡Excelente! ScratchJr será nuestro taller, nuestro escenario, nuestro lugar secreto para crear todo lo que imaginemos. ¿Están listos para abrir la puerta de nuestro taller?</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-2">
+                <h2>⚡ Actividad 2: Explorando Nuestro Taller Digital ⏰ 20 minutos</h2>
+                <p>Que los estudiantes se sientan cómodos y seguros navegando la interfaz de ScratchJr, entendiendo el propósito de cada sección principal de forma lúdica.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Abriendo la Puerta Secreta ⏰ 5 minutos</h3>
+                            <p>Guiar a los niños paso a paso para abrir la aplicación. Esta es una victoria importante.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">Muy bien, equipo de creadores. Es hora de entrar a nuestro taller. Miren sus pantallas. Necesitamos encontrar la puerta de entrada. Busquen un ícono que tiene la carita de un gatito naranja muy amigable. ¿Lo ven? ¡Perfecto! Ahora, con mucho cuidado, usen su dedo mágico para tocar suavemente esa carita. ¡Uno, dos, tres, toquen!</p>
+                                <p class="dialogue assistant">(El facilitador camina por el salón, ayudando a quienes lo necesiten. Una vez que todos están en la pantalla principal de ScratchJr).</p>
+                                <p class="dialogue assistant">¡Lo lograron! ¡Han abierto la puerta a nuestro taller! ¡Felicidades, creadores! Ahora toquen la casita para ir a sus proyectos y luego toquen el signo de 'más' (+) en la hoja blanca para empezar un nuevo proyecto. ¡Están dentro!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Un Tour por el Taller de Magia ⏰ 10 minutos</h3>
+                            <p>(El facilitador proyecta su propia pantalla de ScratchJr y señala cada parte mientras la explica con analogías).</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">¡Miren esto! ¡Ya tenemos a nuestro primer actor en el escenario! Este gatito se llama 'Sprite', y será nuestro protagonista. ¡Él hará todo lo que nosotros le digamos!</p>
+                                <p class="dialogue assistant">Todo este espacio blanco grande... <strong>(señala el área del escenario)</strong> ...es nuestro <strong>Escenario Mágico</strong>. Aquí es donde sucederán todas nuestras historias. Podemos hacer que parezca una selva, el espacio exterior, ¡o hasta el fondo del mar!</p>
+                                <p class="dialogue assistant">Ahora, miren abajo... <strong>(señala el área de los bloques de código)</strong>. ¿Ven todas esas piezas de colores? ¡Son como piezas de LEGO mágicas! Cada una es una instrucción, un hechizo. La amarilla es para empezar la magia, la azul es para moverse, la morada es para hablar... ¡Las iremos descubriendo poco a poco!</p>
+                                <p class="dialogue assistant">Y la pieza más importante de todas... ¿ven esta <strong>Bandera Verde</strong> arriba? ¡Esa es la palabra mágica! Cuando la tocamos, es como decir '¡Abracadabra!' y todo lo que hayamos construido con nuestros bloques mágicos... ¡COBRARÁ VIDA! ¡Es el botón de 'ACCIÓN'!</p>
+                            </div>
+                        </div>
+                    </div>
+                     <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Tiempo de Juego Libre y Descubrimiento ⏰ 5 minutos</h3>
+                            <p>Anima a los estudiantes a explorar libremente, arrastrando bloques y observando los resultados sin miedo a cometer errores.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">Ahora les daré el poder a ustedes. Quiero que por unos minutos sean exploradores. Tomen cualquiera de los bloques azules de movimiento de abajo, arrástrenlo con su dedo y únanlo al bloque amarillo que ya está ahí. Después, toquen la bandera verde. ¡Vean qué pasa! No tengan miedo de equivocarse, ¡en este taller no hay errores, solo descubrimientos divertidos! Prueben diferentes bloques. ¿Qué pasa si ponen el bloque de saltar? ¿Y el de girar? ¡Exploren, creadores!</p>
+                                <p class="dialogue assistant"><strong>⭐ Tip del Gnius Coach:</strong> Camina por el salón y celebra los pequeños descubrimientos. <em>"¡Wow, María, hiciste que tu gato saltara! ¡Increíble!"</em> o <em>"¡Mira eso, Luis! ¡Tu gato está girando! ¡Qué genial!"</em>. El refuerzo positivo en esta etapa es crucial.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-3">
+                 <h2>⚡ Actividad 3: Mi Primera Creación: ¡Un Personaje! ⏰ 10 minutos</h2>
+                <p>Dar a los estudiantes una sensación de logro y autoría al permitirles personalizar su primer sprite. Es su primera "victoria" como creadores.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: El Toque del Inventor ⏰ 8 minutos</h3>
+                            <p>Guiar a los niños paso a paso para abrir el editor de personajes y hacer una modificación simple.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">¡Exploradores, hicieron un trabajo fantástico! Ahora, todo gran inventor le pone su sello personal a sus creaciones. ¡Vamos a hacer que nuestro personaje sea ÚNICO! ¿Ven al gatito en la lista de personajes a la izquierda? Tóquenlo y mantengan el dedo presionado hasta que empiece a temblar, y luego toquen el <strong>pincel mágico</strong> que aparece. ¡Bienvenidos al estudio de diseño!</p>
+                                <p class="dialogue assistant">(Una vez dentro del editor de personajes).</p>
+                                <p class="dialogue assistant">¡Miren todas estas herramientas! Por hoy, vamos a usar el <strong>bote de pintura</strong>. Tóquenlo. Ahora, elijan su color favorito de la paleta de abajo. ¿Listo? ¡Ahora toquen una parte del cuerpo del gato! ¡Miren, ha cambiado de color! ¡Es un gato azul! ¡Un gato verde! ¡Un gato de su color favorito! Si se sienten aventureros, pueden usar el pincel para dibujarle un sombrero o unos bigotes divertidos.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: El Desfile de los Creadores y Cierre ⏰ 2 minutos</h3>
+                            <p>(El facilitador concluye la sesión celebrando el trabajo de todos y creando anticipación).</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                 <p class="dialogue assistant">¡Atención, atención! ¡Detengan todo! Quiero ver esas increíbles creaciones. Voy a pasar por sus lugares para ver a sus personajes únicos y maravillosos... ¡Wow, qué personaje tan colorido! ¡Me encanta ese sombrero! ¡Han hecho un trabajo espectacular!</p>
+                                 <p class="dialogue assistant">Hoy han dado su primer gran paso. Abrieron su taller de magia, exploraron las herramientas y le dieron vida y color a su primer personaje. ¡Se han graduado como Creadores de Gnius Club! En nuestra próxima misión, aprenderemos a darles instrucciones, como si fuéramos directores de una película, para que se muevan y vivan grandes aventuras. ¡Prepárense! ¡Lo hicieron increíble hoy, genios! ¡Nos vemos en la próxima misión!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
 </html>
